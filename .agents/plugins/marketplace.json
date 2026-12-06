@@ -1,0 +1,21 @@
+{
+  "name": "chatgpt-plugins-mstore",
+  "interface": {
+    "displayName": "MStore Marketplace"
+  },
+  "plugins": [
+    {
+      "name": "mstroe-trade",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/chatgpt-plugins-mstore/chatgpt-plugins-mstore-trade.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
