@@ -16,6 +16,19 @@
         "authentication": "ON_INSTALL"
       },
       "category": "Productivity"
+    },
+    {
+      "name": "mstore-ima",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/chatgpt-plugins-mstore/chatgpt-plugins-mstore-ima.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
     }
   ]
 }
