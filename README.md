@@ -20,7 +20,7 @@ Codex reads the marketplace from `.agents/plugins/marketplace.json`. Each entry 
 
 | Plugin | Source | Category | Description |
 |--------|--------|----------|-------------|
-| `lqhd-codex` | `chatgpt-plugins-mstore/chatgpt-plugins-mstore-trade` | Productivity | Foreign trade customer development: eight specialist subagents and nine skills covering company profiling, overseas buyer sourcing, background checks, Teyi list processing, workbench ingestion, outreach emails, bounce governance, follow-up cadence and client / regional reports. |
+| `mstore-trade` | `chatgpt-plugins-mstore/chatgpt-plugins-mstore-trade` | Productivity | Foreign trade customer development: eight specialist subagents and nine skills covering company profiling, overseas buyer sourcing, background checks, Teyi list processing, workbench ingestion, outreach emails, bounce governance, follow-up cadence and client / regional reports. |
 
 ## Add the marketplace in Codex
 

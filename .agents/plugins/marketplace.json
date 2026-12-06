@@ -5,7 +5,7 @@
   },
   "plugins": [
     {
-      "name": "mstroe-trade",
+      "name": "mstore-trade",
       "source": {
         "source": "url",
         "url": "https://github.com/chatgpt-plugins-mstore/chatgpt-plugins-mstore-trade.git",
