@@ -20,7 +20,9 @@ Codex reads the marketplace from `.agents/plugins/marketplace.json`. Each entry 
 
 | Plugin | Source | Category | Description |
 |--------|--------|----------|-------------|
-| `mstore-trade` | `chatgpt-plugins-mstore/chatgpt-plugins-mstore-trade` | Productivity | Foreign trade customer development: eight specialist subagents and nine skills covering company profiling, overseas buyer sourcing, background checks, Teyi list processing, workbench ingestion, outreach emails, bounce governance, follow-up cadence and client / regional reports. |
+| `mstore-trade` | `chatgpt-plugins-mstore/chatgpt-plugins-mstore-trade` | Productivity | Foreign trade customer development: seven specialist subagents and eight skills covering company profiling, overseas buyer sourcing, background checks, Teyi list processing, workbench ingestion, outreach emails, bounce governance, follow-up cadence and client / regional reports. |
+| `mstore-ima` | `chatgpt-plugins-mstore/chatgpt-plugins-mstore-ima` | Productivity | Unified IMA OpenAPI skill for notes and knowledge base management (search, create, append, upload files, add web pages). |
+| `mskit-seedream` | `chatgpt-plugins-mskit/chatgpt-plugins-mskit-seedream` | Productivity | Seedream image generation: bundled MCP server for text-to-image, image-to-image, multi-image fusion, sequential generation and layer decomposition, plus the image-generation skill. |
 
 ## Add the marketplace in Codex
 

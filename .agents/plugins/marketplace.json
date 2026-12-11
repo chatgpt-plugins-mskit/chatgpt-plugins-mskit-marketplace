@@ -29,6 +29,19 @@
         "authentication": "ON_INSTALL"
       },
       "category": "Productivity"
+    },
+    {
+      "name": "mskit-seedream",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/chatgpt-plugins-mskit/chatgpt-plugins-mskit-seedream.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
     }
   ]
 }
