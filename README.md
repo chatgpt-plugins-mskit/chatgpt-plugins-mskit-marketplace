@@ -1,6 +1,6 @@
-# chatgpt-plugins-mstore-marketplace
+# chatgpt-plugins-mskit-marketplace
 
-A **Codex plugin marketplace** for the `chatgpt-plugins-mstore` plugins. It is a thin catalog: the marketplace manifest lives in this repository, and each plugin is fetched from its own GitHub repository, so plugins keep their own version history and release cadence.
+A **Codex plugin marketplace** for the `chatgpt-plugins-mskit` plugins. It is a thin catalog: the marketplace manifest lives in this repository, and each plugin is fetched from its own GitHub repository, so plugins keep their own version history and release cadence.
 
 ## Manifest
 
@@ -20,8 +20,8 @@ Codex reads the marketplace from `.agents/plugins/marketplace.json`. Each entry 
 
 | Plugin | Source | Category | Description |
 |--------|--------|----------|-------------|
-| `mstore-trade` | `chatgpt-plugins-mstore/chatgpt-plugins-mstore-trade` | Productivity | Foreign trade customer development: seven specialist subagents and eight skills covering company profiling, overseas buyer sourcing, background checks, Teyi list processing, workbench ingestion, outreach emails, bounce governance, follow-up cadence and client / regional reports. |
-| `mstore-ima` | `chatgpt-plugins-mstore/chatgpt-plugins-mstore-ima` | Productivity | Unified IMA OpenAPI skill for notes and knowledge base management (search, create, append, upload files, add web pages). |
+| `mskit-trade` | `chatgpt-plugins-mskit/chatgpt-plugins-mskit-trade` | Productivity | Foreign trade customer development: seven specialist subagents and eight skills covering company profiling, overseas buyer sourcing, background checks, Teyi list processing, workbench ingestion, outreach emails, bounce governance, follow-up cadence and client / regional reports. |
+| `mskit-ima` | `chatgpt-plugins-mskit/chatgpt-plugins-mskit-ima` | Productivity | Unified IMA OpenAPI skill for notes and knowledge base management (search, create, append, upload files, add web pages). |
 | `mskit-seedream` | `chatgpt-plugins-mskit/chatgpt-plugins-mskit-seedream` | Productivity | Seedream image generation: bundled MCP server for text-to-image, image-to-image, multi-image fusion, sequential generation and layer decomposition, plus the image-generation skill. |
 
 ## Add the marketplace in Codex
@@ -29,7 +29,7 @@ Codex reads the marketplace from `.agents/plugins/marketplace.json`. Each entry 
 Register it by GitHub shorthand (or by Git URL), then open the plugin catalog in Codex, select this marketplace and install the plugins you want:
 
 ```bash
-codex plugin marketplace add chatgpt-plugins-mstore/chatgpt-plugins-mstore-marketplace
+codex plugin marketplace add chatgpt-plugins-mskit/chatgpt-plugins-mskit-marketplace
 ```
 
 Other useful commands:
@@ -37,7 +37,7 @@ Other useful commands:
 ```bash
 codex plugin marketplace list      # show configured marketplaces and their resolved roots
 codex plugin marketplace upgrade   # refresh marketplace snapshots
-codex plugin marketplace remove chatgpt-plugins-mstore
+codex plugin marketplace remove chatgpt-plugins-mskit
 ```
 
 When this repository is opened as the project root, the same manifest is also picked up automatically as the repository marketplace.
@@ -52,7 +52,7 @@ When this repository is opened as the project root, the same manifest is also pi
      "name": "my-plugin",
      "source": {
        "source": "url",
-       "url": "https://github.com/chatgpt-plugins-mstore/my-plugin.git",
+       "url": "https://github.com/chatgpt-plugins-mskit/my-plugin.git",
        "ref": "main"
      },
      "policy": {
@@ -70,7 +70,7 @@ When this repository is opened as the project root, the same manifest is also pi
      "name": "my-plugin",
      "source": {
        "source": "git-subdir",
-       "url": "https://github.com/chatgpt-plugins-mstore/my-plugins.git",
+       "url": "https://github.com/chatgpt-plugins-mskit/my-plugins.git",
        "path": "./plugins/my-plugin",
        "ref": "main"
      },
@@ -88,6 +88,7 @@ When this repository is opened as the project root, the same manifest is also pi
 ## Notes
 
 - `name` entries must be unique across the marketplace, and the marketplace `name` is the key Codex uses under `~/.codex/plugins/cache/`, so keep both in kebab-case and stable.
+- An entry's `name` must exactly match the plugin's own `name` in root `plugin.json` (and the compatibility `.codex-plugin/plugin.json`). A mismatch makes install fail with `plugin.json name ... does not match marketplace plugin name ...`.
 - Every entry needs `policy.installation`, `policy.authentication` and `category`.
 - Git-based entries accept a `ref` or a full 40-character commit `sha`. Use `ref` to follow a branch, or `sha` to pin a release.
 - If Codex cannot resolve an entry's source (for example the plugin repository has no `.codex-plugin/plugin.json` on that ref, or the repository is not accessible to you), it skips that entry rather than failing the whole marketplace.
