@@ -1,14 +1,14 @@
 {
-  "name": "chatgpt-plugins-mstore",
+  "name": "mskit-marketplace",
   "interface": {
-    "displayName": "MStore Marketplace"
+    "displayName": "mskit-marketplace"
   },
   "plugins": [
     {
-      "name": "mstore-trade",
+      "name": "mskit-trade",
       "source": {
         "source": "url",
-        "url": "https://github.com/chatgpt-plugins-mstore/chatgpt-plugins-mstore-trade.git",
+        "url": "https://github.com/chatgpt-plugins-mskit/chatgpt-plugins-mskit-trade.git",
         "ref": "main"
       },
       "policy": {
@@ -18,10 +18,10 @@
       "category": "Productivity"
     },
     {
-      "name": "mstore-ima",
+      "name": "mskit-ima",
       "source": {
         "source": "url",
-        "url": "https://github.com/chatgpt-plugins-mstore/chatgpt-plugins-mstore-ima.git",
+        "url": "https://github.com/chatgpt-plugins-mskit/chatgpt-plugins-mskit-ima.git",
         "ref": "main"
       },
       "policy": {
